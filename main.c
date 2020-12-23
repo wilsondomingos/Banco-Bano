@@ -1,5 +1,6 @@
 #include <stdio.h>
 #include <stdlib.h>
+#include <locale.h>
 #define CONTASKIDS  150
 
 typedef struct data
@@ -59,12 +60,13 @@ void menuCliente();
 void menuHistorico()
 {
     int op;
-    printf("\n\n\n\t\t\t Menu Historico \n\n");
+    do{
+		    printf("\n\n\n\t\t\t Menu Historico \n\n");
     printf("\t\tQ. QUANTIDADE DE PROCESSOS FEITOS EM UMA CONTA \n");
     printf("\t\tR. RELATORIO DE OPERAÇÃO EM UMA DATA \n");
     printf("\t\tH. HISTORICO POR CONTA \n");
     printf("\t\tL. LEVANTAR \n");
-    printf("\t\tS. SAIR \n");
+    printf("\t\tV. VOLTAR \n");
     op=getch();
     system("cls");
     switch(toupper(op))
@@ -77,18 +79,24 @@ void menuHistorico()
         break;
     case 'L':
         break;
-    case 'S':
+    case 'V':
         menuCliente();
         break;
+    default:
+    	printf("Opção invalida");
 
 
     }
+	}while(1);
+	
+
 
 }
 
 void menuSistema()
 {
-    int op;
+	do{
+		 int op;
     printf("\n\n\n\t\t\t Menu Sistema \n\n");
     printf("\t\tQ. QUANTIDADE DE CONTA EXISTENTES \n");
     printf("\t\tU. QUANTIDADE DE CONTA KIDS EXISTENTES  \n");
@@ -103,7 +111,7 @@ void menuSistema()
     printf("\t\tV. DESATIVAR CONTA DE UM CLIENTE \n");
     printf("\t\tE. VERIFICAR SE EXISTE CONTA COM DALDO MENOR QUE n \n");
     printf("\t\tC. LISTAR OS CLIENTES DE ORDEM ALFABETICA \n");
-    printf("\t\tS. SAIR \n");
+    printf("\t\tS. VOLTAR \n");
     op=getch();
     system("cls");
     switch(toupper(op))
@@ -137,13 +145,18 @@ void menuSistema()
     case 'S':
         menuInicial();
         break;
+     default:
+    	printf("Opção invalida");
 
     }
+	}while(1);
+   
 }
 
 void menuCliente()
 {
-    int op;
+	do{
+		int op;
     printf("\n\n\n\t\t\t Menu Cliente \n\n");
     printf("\t\tT. TRANSFERIR \n");
     printf("\t\tD. DEPOSITAR \n");
@@ -152,7 +165,7 @@ void menuCliente()
     printf("\t\tE. DEPOSITAR EM KID \n");
     printf("\t\tR. CRIAR CONTA KID \n");
     printf("\t\tH. HISTORICOS DE OPERAÇÕES \n");
-    printf("\t\tS. SAIR \n");
+    printf("\t\tV. VOLTAR \n");
     op=getch();
     system("cls");
 
@@ -174,17 +187,22 @@ void menuCliente()
         menuHistorico();
 
         break;
-    case 'S':
+    case 'V':
         menuInicial();
         break;
+     default:
+    	printf("Opção invalida");
 
     }
+	}while(1);
+    
 }
 
 void menuInicial()
 {
     int op;
-    printf("\n\n\n\t\t\t Bem-Vindo ao Banco Bano \n\n");
+    do{
+    	    printf("\n\n\n\t\t\t Bem-Vindo ao Banco Bano \n\n");
     printf("\t\tC. CLIENTE \n");
     printf("\t\tI. SISTEMA \n");
     printf("\t\tS. SAIR \n");
@@ -202,9 +220,15 @@ void menuInicial()
     case 'S':
         exit(1);
         break;
+     default:
+    	printf("Opção invalida");
 
 
     }
+		
+	}while(1);
+
+
 }
 
 
@@ -212,6 +236,7 @@ void menuInicial()
 
 int main()
 {
+	setlocale(LC_ALL, "Portuguese");
     while(1)
     {
         menuInicial();
