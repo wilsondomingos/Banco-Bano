@@ -3,12 +3,10 @@
 	<stdio.h>
 	<stdlib.h>
 
-1608835208 source:d:\cadeiras\aed\banco-bano\main.c
+1609003596 source:d:\cadeiras\aed\banco-bano\main.c
 	"metodos.h"
 
-1608839329 d:\cadeiras\aed\banco-bano\metodos.h
-	<stdio.h>
-	<stdlib.h>
+1609003752 d:\cadeiras\aed\banco-bano\metodos.h
 	"declaracao.h"
 
 1608829149 d:\cadeiras\aed\banco-bano\declaracao.c
@@ -16,7 +14,7 @@
 	<stdlib.h>
 	<locale.h>
 
-1608839089 d:\cadeiras\aed\banco-bano\declaracao.h
+1608994742 d:\cadeiras\aed\banco-bano\declaracao.h
 	<stdio.h>
 	<stdlib.h>
 	<locale.h>

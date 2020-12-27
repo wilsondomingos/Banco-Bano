@@ -9,18 +9,19 @@
 Nesse arquivo contem todas as estruturas, variaveis globais, deritivas define e os includes
 */
 
-typedef struct data
+typedef struct 
 {
     int dia,ano;
     int mes;
-} DATA;
-typedef struct datanascimento
-{
-    int dia,ano;
-    int mes;
-} DATANASCIMENTO;
+}DATA;
 
-typedef struct Cliente
+typedef struct 
+{
+    int dia,ano;
+    int mes;
+}DATANASCIMENTO;
+
+typedef struct 
 {
     char nome_cliente[50];
     char bi[39];
@@ -29,23 +30,23 @@ typedef struct Cliente
     float valor;
     DATANASCIMENTO data_nascimento;
     DATA datas;
-} CLIENTE;
+}CLIENTE;
 
-typedef struct Conta
+typedef struct 
 {
-    CLIENTE  cliente;
+    CLIENTE cliente;
     struct Conta *prox;
     int numero_conta;
-} CONTA;
+}CONTA;
 
-typedef struct historico
+typedef struct 
 {
     CONTA *conta;
     struct historico *prox;
     struct historico *ant;
 } HISTORICO;
 
-typedef struct Conta_Kids
+typedef struct 
 {
     CLIENTE *cliente;
     DATA *datas;
